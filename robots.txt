@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /listing/index.html
+
+Sitemap: https://property.zentrapropertygroup.com/sitemap.xml
